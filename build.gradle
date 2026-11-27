@@ -1,1 +1,12 @@
-plugins { id 'com.android.application' version '8.5.2' apply false }
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.example.lightswitch'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.example.lightswitch"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+}
